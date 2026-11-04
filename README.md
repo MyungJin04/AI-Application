@@ -9,6 +9,7 @@
 | 과제 3: 미세조정 · ONNX 배포 · 폐루프 평가 | [과제3_202312312_송명진.ipynb](assignment3/과제3_202312312_송명진.ipynb)<br>[my_policy_v1.onnx](assignment3/my_policy_v1.onnx)<br>[compare_v1.csv](assignment3/compare_v1.csv)<br>[my_policy_v1_result.json](assignment3/my_policy_v1_result.json) | 문제 1~6 자동채점 통과 출력 및 저장된 오류 없음 확인. 심화 결과표·근거 3줄 확인. ONNX 평가 결과와 CSV·JSON 일치 검증 완료 |
 | 7주차 리더보드 v2: DAgger | [my_policy_v2.onnx](week07/my_policy_v2.onnx)<br>[실험 기록과 실행 노트북](week07/README.md) | DAgger 2회전 완료. 선택 v1. ONNX 계약·배치 1/8 출력 검증 완료. 공개 세 시드 평균 1.0× 86.43 / 1.2× 69.58 |
 | 8주차 비교 리포트: 모듈형 vs E2E | [비교 리포트](week08/비교리포트_202312312_송명진.md)<br>[실행 노트북·결과](week08/README.md) | 전체 실험 실행 완료. 정책×조건 점수표·그래프·해석 5문장 및 CSV 일치 검증 완료 |
+| 과제 4: RL 미니환경 | [과제4_202312312_송명진.ipynb](assignment4/과제4_202312312_송명진.ipynb)<br>[로그·결과·ONNX·심화 비교](assignment4/README.md) | 문제 1~6 자동채점 통과 및 전체 실행 오류 없음. 선택 심화 BC 계수 3종 비교·3줄 해석 완료. ONNX 배치 1/8과 원본 모델 출력 일치 확인 |
 
 자동채점 셀의 소스는 배포본과 동일하게 보존했습니다.
 
