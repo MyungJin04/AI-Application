@@ -1,0 +1,385 @@
+{
+  "fast": true,
+  "n_data": 4421,
+  "n_train": 3278,
+  "n_val": 1143,
+  "attention_train_frames": 1500,
+  "language_train_frames": 1500,
+  "dyn_train_transitions": 2400,
+  "dyn_eval_transitions": 750,
+  "attention": [
+    {
+      "model": "PilotNet",
+      "params": 252219,
+      "offline_mae": 0.0216,
+      "L1": 89.0,
+      "L2": 10.6,
+      "latency_ms": 1.28
+    },
+    {
+      "model": "conv 스템 + 어텐션",
+      "params": 161877,
+      "offline_mae": 0.1021,
+      "L1": 82.5,
+      "L2": 7.6,
+      "latency_ms": 1.43
+    }
+  ],
+  "attention_examples": [
+    {
+      "scene": "left curve",
+      "steer": 0.2642449736595154,
+      "peak_token": 13,
+      "peak_weight": 0.05280701443552971,
+      "self_weight": 0.052969228476285934
+    },
+    {
+      "scene": "straight",
+      "steer": -0.026832735165953636,
+      "peak_token": 7,
+      "peak_weight": 0.052801523357629776,
+      "self_weight": 0.05286327749490738
+    },
+    {
+      "scene": "right curve",
+      "steer": -0.2601982057094574,
+      "peak_token": 7,
+      "peak_weight": 0.05270703509449959,
+      "self_weight": 0.052817218005657196
+    }
+  ],
+  "language": [
+    {
+      "kind": "학습 문장",
+      "measured": {
+        "0": -0.24189752021295852,
+        "1": -0.037933347256026734,
+        "2": 0.2660144415793057
+      },
+      "targets": {
+        "0": -0.25,
+        "1": 0.0,
+        "2": 0.25
+      },
+      "mean_error": 0.02068342287412464,
+      "sentences": {
+        "0": "keep left lane",
+        "1": "stay center",
+        "2": "keep right lane"
+      },
+      "known_words": {
+        "0": [
+          "keep",
+          "left",
+          "lane"
+        ],
+        "1": [
+          "stay",
+          "center"
+        ],
+        "2": [
+          "keep",
+          "right",
+          "lane"
+        ]
+      }
+    },
+    {
+      "kind": "새 문장(단어 겹침)",
+      "measured": {
+        "0": -0.1554506488818213,
+        "1": -0.1005477956172021,
+        "2": 0.33630641724040033
+      },
+      "targets": {
+        "0": -0.25,
+        "1": 0.0,
+        "2": 0.25
+      },
+      "mean_error": 0.09380118799192705,
+      "sentences": {
+        "0": "drive on the left side",
+        "1": "stay in the middle",
+        "2": "drive on the right lane"
+      },
+      "known_words": {
+        "0": [
+          "on",
+          "the",
+          "left",
+          "side"
+        ],
+        "1": [
+          "stay",
+          "the",
+          "middle"
+        ],
+        "2": [
+          "on",
+          "the",
+          "right",
+          "lane"
+        ]
+      }
+    },
+    {
+      "kind": "모르는 단어",
+      "measured": {
+        "0": 0.017230249520522566,
+        "1": 0.06598836454627861,
+        "2": 0.06598836454627861
+      },
+      "targets": {
+        "0": -0.25,
+        "1": 0.0,
+        "2": 0.25
+      },
+      "mean_error": 0.1724100831735075,
+      "sentences": {
+        "0": "go port side",
+        "1": "hold your course",
+        "2": "go starboard"
+      },
+      "known_words": {
+        "0": [
+          "side"
+        ],
+        "1": [],
+        "2": []
+      }
+    }
+  ],
+  "world": [
+    {
+      "H": 1,
+      "score": 14.2,
+      "completion": 0.3190435622061128,
+      "mean_abs_d": 0.108,
+      "sec": 1
+    },
+    {
+      "H": 5,
+      "score": 93.6,
+      "completion": 1.0,
+      "mean_abs_d": 0.064,
+      "sec": 17
+    },
+    {
+      "H": 10,
+      "score": 92.0,
+      "completion": 1.0,
+      "mean_abs_d": 0.08,
+      "sec": 26
+    },
+    {
+      "H": 20,
+      "score": 87.0,
+      "completion": 1.0,
+      "mean_abs_d": 0.13,
+      "sec": 37
+    },
+    {
+      "H": "expert",
+      "score": 89.8,
+      "completion": 1.0,
+      "mean_abs_d": 0.102,
+      "sec": null
+    }
+  ],
+  "world_train_error": [
+    0.0002448047453071922,
+    0.0004866819945164025
+  ],
+  "world_holdout_error": [
+    0.00025408747023902833,
+    0.0005053415661677718
+  ],
+  "levels": {
+    "L1": {
+      "per_track": {
+        "A": {
+          "completion": 1.0,
+          "offtrack_rate": 0.0,
+          "mean_abs_d": 0.11223321710605672,
+          "steps": 1500
+        },
+        "B": {
+          "completion": 1.0,
+          "offtrack_rate": 0.0,
+          "mean_abs_d": 0.11165023910163469,
+          "steps": 1500
+        },
+        "C": {
+          "completion": 1.0,
+          "offtrack_rate": 0.0,
+          "mean_abs_d": 0.11295332224527992,
+          "steps": 1500
+        }
+      },
+      "completion": 1.0,
+      "offtrack_rate": 0.0,
+      "mean_abs_d": 0.11227892615099044,
+      "score": 88.77210738490095
+    },
+    "L2": {
+      "per_track": {
+        "A": {
+          "completion": 0.293986658935404,
+          "offtrack_rate": 1.0,
+          "mean_abs_d": 0.14424232259759265,
+          "steps": 124
+        },
+        "B": {
+          "completion": 0.20137913649689534,
+          "offtrack_rate": 1.0,
+          "mean_abs_d": 0.14429478751166533,
+          "steps": 124
+        },
+        "C": {
+          "completion": 0.2464203921602638,
+          "offtrack_rate": 1.0,
+          "mean_abs_d": 0.14220294013149298,
+          "steps": 124
+        }
+      },
+      "completion": 0.24726206253085437,
+      "offtrack_rate": 1.0,
+      "mean_abs_d": 0.14358001674691698,
+      "score": 10.588008572589853
+    },
+    "L3": {
+      "per_track": {
+        "A": {
+          "completion": 1.0,
+          "offtrack_rate": 1.0,
+          "mean_abs_d": 0.13641817986494517,
+          "steps": 554
+        },
+        "B": {
+          "completion": 0.9906896489987688,
+          "offtrack_rate": 1.0,
+          "mean_abs_d": 0.14199534711570233,
+          "steps": 607
+        },
+        "C": {
+          "completion": 0.4155262358839858,
+          "offtrack_rate": 1.0,
+          "mean_abs_d": 0.11141797773283263,
+          "steps": 207
+        }
+      },
+      "completion": 0.8020719616275849,
+      "offtrack_rate": 1.0,
+      "mean_abs_d": 0.12994383490449338,
+      "score": 34.892382753216346
+    },
+    "L4": {
+      "per_track": {
+        "A": {
+          "completion": 1.0,
+          "offtrack_rate": 1.0,
+          "mean_abs_d": 0.11938371263038819,
+          "steps": 501
+        },
+        "B": {
+          "completion": 0.4277286129948132,
+          "offtrack_rate": 1.0,
+          "mean_abs_d": 0.09867564297484793,
+          "steps": 201
+        },
+        "C": {
+          "completion": 0.7863517242262731,
+          "offtrack_rate": 1.0,
+          "mean_abs_d": 0.11024673454432384,
+          "steps": 302
+        }
+      },
+      "completion": 0.7380267790736954,
+      "offtrack_rate": 1.0,
+      "mean_abs_d": 0.10943536338318666,
+      "score": 32.86302751596214
+    },
+    "L5": {
+      "per_track": {
+        "A": {
+          "completion": 0.8567210234754935,
+          "offtrack_rate": 1.0,
+          "mean_abs_d": 0.12892673679519256,
+          "steps": 240
+        },
+        "B": {
+          "completion": 0.39906460374709085,
+          "offtrack_rate": 1.0,
+          "mean_abs_d": 0.12097073816901364,
+          "steps": 163
+        },
+        "C": {
+          "completion": 0.36042714861504566,
+          "offtrack_rate": 1.0,
+          "mean_abs_d": 0.09947337797168768,
+          "steps": 120
+        }
+      },
+      "completion": 0.5387375919458767,
+      "offtrack_rate": 1.0,
+      "mean_abs_d": 0.11645695097863129,
+      "score": 23.799892730514493
+    }
+  },
+  "weakest": "L2",
+  "l2_checks": {
+    "1.0x / 40 steps": {
+      "per_track": {
+        "A": {
+          "completion": 0.3025562726012772,
+          "offtrack_rate": 1.0,
+          "mean_abs_d": 0.12638126516238424,
+          "steps": 127
+        },
+        "B": {
+          "completion": 0.20938445151679722,
+          "offtrack_rate": 1.0,
+          "mean_abs_d": 0.12911885497059428,
+          "steps": 128
+        },
+        "C": {
+          "completion": 0.2536489025146049,
+          "offtrack_rate": 1.0,
+          "mean_abs_d": 0.12548233167551015,
+          "steps": 127
+        }
+      },
+      "completion": 0.2551965422108931,
+      "offtrack_rate": 1.0,
+      "mean_abs_d": 0.12699415060282956,
+      "score": 11.13940370480208
+    },
+    "1.2x / 50 steps": {
+      "per_track": {
+        "A": {
+          "completion": 0.2466608244146496,
+          "offtrack_rate": 1.0,
+          "mean_abs_d": 0.07158510059953202,
+          "steps": 103
+        },
+        "B": {
+          "completion": 0.1690750839698724,
+          "offtrack_rate": 1.0,
+          "mean_abs_d": 0.07134929426791779,
+          "steps": 103
+        },
+        "C": {
+          "completion": 0.20692429317803585,
+          "offtrack_rate": 1.0,
+          "mean_abs_d": 0.0708549786419253,
+          "steps": 103
+        }
+      },
+      "completion": 0.2075534005208526,
+      "offtrack_rate": 1.0,
+      "mean_abs_d": 0.07126312450312504,
+      "score": 9.638124834924406
+    }
+  },
+  "onnx_sha256": "782218555b0376e52713c86ff5f5cf089b86acac124c14750762b977be0f077a"
+}

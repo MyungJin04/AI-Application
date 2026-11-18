@@ -1,0 +1,11 @@
+{
+  "levels": {
+    "L1": 88.8,
+    "L2": 10.6,
+    "L3": 34.9,
+    "L4": 32.9,
+    "L5": 23.8
+  },
+  "policy": "outputs\\week11\\my_policy_v3.onnx",
+  "weakest": "L2"
+}
