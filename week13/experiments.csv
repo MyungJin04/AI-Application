@@ -1,0 +1,19 @@
+experiment,policy,condition,score
+quantization,FP32,L1,86.7
+quantization,FP32,dark,23.1
+quantization,FP32,L3,25.4
+quantization,INT8 기본 캘리브레이션,L1,86.8
+quantization,INT8 기본 캘리브레이션,dark,23.1
+quantization,INT8 기본 캘리브레이션,L3,25.5
+quantization,INT8 랜덤화 캘리브레이션,L1,86.7
+quantization,INT8 랜덤화 캘리브레이션,dark,23.1
+quantization,INT8 랜덤화 캘리브레이션,L3,25.5
+safety,E2E 단독,L1,86.7
+safety,E2E 단독,dark,23.1
+safety,E2E 단독,L3,25.4
+safety,모듈형 단독(노출 보정),L1,88.4
+safety,모듈형 단독(노출 보정),dark,9.2
+safety,모듈형 단독(노출 보정),L3,34.4
+safety,E2E + 안전 래퍼,L1,85.6
+safety,E2E + 안전 래퍼,dark,22.9
+safety,E2E + 안전 래퍼,L3,25.4

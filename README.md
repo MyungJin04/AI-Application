@@ -12,6 +12,7 @@
 | 과제 4: RL 미니환경 | [과제4_202312312_송명진.ipynb](assignment4/과제4_202312312_송명진.ipynb)<br>[로그·결과·ONNX·심화 비교](assignment4/README.md) | 문제 1~6 자동채점 통과 및 전체 실행 오류 없음. 선택 심화 BC 계수 3종 비교·3줄 해석 완료. ONNX 배치 1/8과 원본 모델 출력 일치 확인 |
 | 11주차 백본 실험 | [비교표·파레토 그림·해석](week11/README.md)<br>[최종 ONNX](week11/my_policy_v3.onnx) | 후보 5개와 외관 대조군 평가 완료. 최종 ONNX의 배치 1·8 출력과 공개 트랙 점수 확인 |
 | 12주차 E2E 실습 | [결과·해석](week12/README.md)<br>[L1~L5 자가 평가](week12/self_eval.json) | 11주차 ONNX로 공개 트랙 평가. 최약 레벨 L2, 10.6점 |
+| 13주차 경량화와 안전 장치 | [결과·해석](week13/README.md)<br>[최종 ONNX](week13/my_policy_w13.onnx)<br>[배포 검사·자가 평가](week13/self_eval.json) | FP32/INT8 3종·OOD·안전 래퍼 9조건 실행 완료. 기본 INT8 배포 점검 PASS, 최약 L2 17.2점 |
 
 자동채점 셀의 소스는 배포본과 동일하게 보존했습니다.
 

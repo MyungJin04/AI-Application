@@ -1,0 +1,27 @@
+{
+  "policy": "my_policy_w13.onnx",
+  "selected": "INT8 기본 캘리브레이션",
+  "check": {
+    "input_dtype": true,
+    "output_dtype": true,
+    "single_io": true,
+    "input_name": true,
+    "input_shape": true,
+    "output_name": true,
+    "batch_ok": true,
+    "finite": true,
+    "range": true,
+    "size_kb": 267,
+    "latency_p99_ms": 1.435,
+    "latency_ok": true,
+    "PASS": true
+  },
+  "levels": {
+    "L1": 86.8,
+    "L2": 17.2,
+    "L3": 25.5,
+    "L4": 32.8,
+    "L5": 24.4
+  },
+  "weakest": "L2"
+}
