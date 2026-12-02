@@ -1,0 +1,55 @@
+{
+  "version": "v3_dagger",
+  "policy": "my_policy_best.onnx",
+  "check": {
+    "single_io": true,
+    "input_name": true,
+    "input_shape": true,
+    "input_dtype": true,
+    "output_name": true,
+    "output_dtype": true,
+    "batch_ok": true,
+    "finite": true,
+    "range_ok": true,
+    "size_kb": 988,
+    "latency_p99_ms": 1.08,
+    "latency_ok": true,
+    "torch_parity": true,
+    "PASS": true
+  },
+  "levels": {
+    "L1": 88.9,
+    "L2": 47.1,
+    "L3": 86.0,
+    "L4": 65.0,
+    "L5": 31.7
+  },
+  "selection_rule": "L2 gains in all seeds versus start and FP32; L1 drop <5; maximize min(L2,L3,L4)",
+  "weakest": "L2",
+  "protocol": {
+    "public": [
+      "A",
+      "B",
+      "C"
+    ],
+    "hidden_seeds": [
+      101,
+      202
+    ],
+    "style_seed": 7,
+    "final_seeds": [
+      0,
+      1,
+      2
+    ],
+    "final_episodes": 2,
+    "tinytrack": "0.3.1"
+  },
+  "seeds": [
+    0,
+    1,
+    2
+  ],
+  "episodes": 2,
+  "sha256": "e57238c3f2e99e447917a136cdc8a9b9e2e5622dd940afd3ff792c7c0cd93e2c"
+}

@@ -13,6 +13,7 @@
 | 11주차 백본 실험 | [비교표·파레토 그림·해석](week11/README.md)<br>[최종 ONNX](week11/my_policy_v3.onnx) | 후보 5개와 외관 대조군 평가 완료. 최종 ONNX의 배치 1·8 출력과 공개 트랙 점수 확인 |
 | 12주차 E2E 실습 | [결과·해석](week12/README.md)<br>[L1~L5 자가 평가](week12/self_eval.json) | 11주차 ONNX로 공개 트랙 평가. 최약 레벨 L2, 10.6점 |
 | 13주차 경량화와 안전 장치 | [결과·해석](week13/README.md)<br>[최종 ONNX](week13/my_policy_w13.onnx)<br>[배포 검사·자가 평가](week13/self_eval.json) | FP32/INT8 3종·OOD·안전 래퍼 9조건 실행 완료. 기본 INT8 배포 점검 PASS, 최약 L2 17.2점 |
+| 14주차 정책 개선 | [실험 기록·확정 비교](week14/README.md)<br>[최종 정책](week14/my_policy_best.onnx) | DAgger 3회전 선택. 5트랙·시드 3·에피소드 2 확정 L2 47.1, L3 86.0. 실험 11행, 배포 PASS |
 
 자동채점 셀의 소스는 배포본과 동일하게 보존했습니다.
 
